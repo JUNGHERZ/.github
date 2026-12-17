@@ -53,6 +53,7 @@ Unsere Arbeit ist einsehbar: Werkzeuge, die wir für uns bauen, veröffentlichen
 
 | Repository | Beschreibung | Stack | Lizenz |
 |---|---|---|---|
+| [**ergando**](https://github.com/JUNGHERZ/ergando) | KI-Agenten für die Arbeit, die im Unternehmen ankommt, auf den eigenen Servern: Sprachmodell frei wählbar, eine Sandbox je Agent, Freigaben durch Menschen, jeder Schritt im Protokoll – MCP-first, self-hosted, Fair Source · [ergando.dev](https://ergando.dev) | TypeScript | FSL-1.1-ALv2 |
 | [**GlassKit**](https://github.com/JUNGHERZ/GlassKit) | Glassmorphism-CSS-Komponentenbibliothek (iOS-26-Liquid-Glass-Look): 24 Komponenten, Dark & Light Mode, Design Tokens – ohne Abhängigkeiten | CSS / HTML | MIT |
 | [**GlassKit-Elements**](https://github.com/JUNGHERZ/GlassKit-Elements) | Vanilla-JS-Web-Components für GlassKit: Shadow DOM, native Form-Integration, 27 Komponenten | JavaScript | MIT |
 | [**GlassKit-Web**](https://github.com/JUNGHERZ/GlassKit-Web) | Astro-Template in der GlassKit-Designsprache: zweisprachig, SEO, No-JS-Fallbacks | Astro | MIT |
